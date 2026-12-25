@@ -39,3 +39,6 @@ The ZIP preserves your original assets, including the phone number on your PDFs 
 - GitHub Pages quickstart: https://docs.github.com/en/pages/quickstart
 - GitHub Pages publishing source: https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
 - Formspree HTML forms: https://formspree.io/html/
+
+## V2 update
+Single-click 600 ms bidirectional theme rotation, SVG marquee, social icons, navigation and button refinements, and replacement portrait. Contact configuration unchanged.

@@ -2,9 +2,12 @@
 const $ = (s, root=document) => root.querySelector(s), $$ = (s, root=document) => [...root.querySelectorAll(s)];
 const root=document.documentElement, reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const theme=$('#theme');
-function updateTheme(){const light=root.dataset.theme==='light';theme.textContent=light?'☾':'☀';theme.setAttribute('aria-label',light?'Switch to dark mode':'Switch to light mode');}
-updateTheme();
-theme.addEventListener('click',()=>{root.dataset.theme=root.dataset.theme==='light'?'dark':'light';try{localStorage.setItem('ap-theme',root.dataset.theme)}catch{}updateTheme()});
+const symbol=theme.querySelector('.theme-symbol');
+const sun='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></svg>';
+const moon='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 13A9 9 0 0 1 11 3a9 9 0 1 0 10 10Z"/></svg>';
+function updateTheme(){const light=root.dataset.theme==='light';symbol.innerHTML=light?moon:sun;theme.setAttribute('aria-label',light?'Switch to dark mode':'Switch to light mode');theme.title=theme.getAttribute('aria-label');}
+updateTheme();let themeBusy=false;
+theme.addEventListener('click',()=>{if(themeBusy)return;const light=root.dataset.theme==='light',dir=light?-1:1;root.dataset.theme=light?'dark':'light';try{localStorage.setItem('ap-theme',root.dataset.theme)}catch{}if(matchMedia('(prefers-reduced-motion: reduce)').matches||!symbol.animate){updateTheme();return}themeBusy=true;const anim=symbol.animate([{transform:'rotate(0deg) scale(1)',opacity:1},{transform:`rotate(${dir*180}deg) scale(.45)`,opacity:0},{transform:`rotate(${dir*360}deg) scale(1)`,opacity:1}],{duration:600,easing:'ease-in-out'});setTimeout(updateTheme,300);anim.finished.catch(()=>{}).finally(()=>{updateTheme();themeBusy=false});});
 const menu=$('#menu'),nav=$('#navlinks');
 function closeMenu(){nav.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.setAttribute('aria-label','Open navigation');menu.textContent='☰'}
 menu.addEventListener('click',()=>{if(nav.classList.contains('open'))closeMenu();else{nav.classList.add('open');menu.setAttribute('aria-expanded','true');menu.setAttribute('aria-label','Close navigation');menu.textContent='✕'}});
