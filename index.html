@@ -46,7 +46,60 @@
 <article class="project" data-categories="qa"><button class="project-media image-open" data-image="assets/qa-report.webp" data-caption="QA Command Center: 23 tests passing in the supplied report." aria-label="Enlarge QA test report"><img src="assets/qa-report.webp" alt="QA report showing 23 tests passing" loading="lazy"><span class="media-zoom">⤢</span></button><div class="project-body"><div class="project-meta"><span>QA AUTOMATION</span><span>01 / 04</span></div><h3>QA Command Center</h3><p>Python test automation framework covering browser UI, REST APIs, WebSockets and load testing, with regression suites in Jenkins.</p><div class="tags"><span>Python</span><span>Pytest</span><span>Selenium</span><span>JMeter</span><span>Jenkins</span></div><details><summary>Technical details</summary><ul><li>31 automated tests developed; supplied report shows 23 passing in one run.</li><li>Page Object Model, JSON schema validation, fixtures and failure screenshots.</li><li>Load tested a FastAPI service at 100, 300 and 600 concurrent users, up to 180,000 requests.</li><li>Database validation with SQL.</li></ul></details><a class="text-link" href="https://github.com/adarshpj09/QA-Command-Center" target="_blank" rel="noopener">Source code ↗</a></div></article>
 <article class="project" data-categories="web data iot"><button class="project-media image-open" data-image="assets/safetrack.webp" data-caption="SafeTrack dashboard — supplied project screenshot." aria-label="Enlarge SafeTrack dashboard"><img src="assets/safetrack.webp" alt="SafeTrack live GPS tracking dashboard" loading="lazy"><span class="media-zoom">⤢</span></button><div class="project-body"><div class="project-meta"><span>FULL STACK · IOT</span><span>02 / 04</span></div><h3>SafeTrack</h3><p>A real-time safety tracker streaming ESP32 GPS readings into a PostgreSQL-backed dashboard with SOS and geofence alerts.</p><div class="tags"><span>ESP32</span><span>React</span><span>Socket.IO</span><span>Supabase</span></div><details><summary>Technical details</summary><ul><li>NEO-7M GPS → Node.js/Socket.IO → PostgreSQL → React.</li><li>Location history, alerts and trail visualisation.</li><li>Leaflet maps with multiple layers and deployment on Render.</li></ul></details><div class="project-links"><a class="text-link" href="https://safetrack-frontend-a2av.onrender.com/" target="_blank" rel="noopener">Live demo ↗</a><a class="text-link" href="https://github.com/adarshpj09/safetrack" target="_blank" rel="noopener">Source ↗</a></div></div></article>
 <article class="project" data-categories="data"><div class="project-media pipeline" role="img" aria-label="Illustrative data pipeline from GPS readings to cleaning, SQL and analysis"><span class="pipeline-label">ILLUSTRATIVE PIPELINE</span><div class="pipe-flow"><div><b>01</b>Raw GPS</div><i>→</i><div><b>02</b>Clean &amp; validate</div><i>→</i><div><b>03</b>SQL analytics</div></div><div class="pipe-graph" aria-hidden="true"><i style="--h:42%"></i><i style="--h:65%"></i><i style="--h:52%"></i><i style="--h:85%"></i><i style="--h:70%"></i><i style="--h:100%"></i><i style="--h:80%"></i><i style="--h:95%"></i><i style="--h:72%"></i><i style="--h:90%"></i><i style="--h:64%"></i></div><span class="pipeline-number">11,800+ <small>simulated GPS records</small></span></div><div class="project-body"><div class="project-meta"><span>DATA ENGINEERING</span><span>03 / 04</span></div><h3>SafeTrack Analytics</h3><p>An ETL pipeline that cleans simulated GPS readings, computes speed and distance, and identifies anomalies for SQL analysis.</p><div class="tags"><span>Python</span><span>pandas</span><span>SQLite</span><span>matplotlib</span></div><details><summary>Technical details</summary><ul><li>Duplicate, missing and invalid coordinate handling.</li><li>Haversine distance and impossible-jump detection.</li><li>SQL window functions for geofence exits, activity and SOS events.</li></ul></details><a class="text-link" href="https://github.com/adarshpj09/safetrack-analytics" target="_blank" rel="noopener">Source code ↗</a></div></article>
-<article class="project" data-categories="web"><button class="project-media image-open hiresync" data-image="assets/hiresync.webp" data-caption="HireSync concept mockup with sample data; future-scope features are not yet built." aria-label="Enlarge HireSync concept mockup"><img src="assets/hiresync.webp" alt="HireSync concept mockup with candidate and recruiter dashboard sample data" loading="lazy"><span class="media-zoom">⤢</span></button><div class="project-body"><div class="project-meta"><span>FULL-STACK DEVELOPMENT</span><span>04 / 04</span></div><h3>HireSync</h3><p>A MERN job portal with role-based candidate and recruiter dashboards, JWT authentication, resume upload and application tracking.</p><div class="tags"><span>MongoDB</span><span>Express</span><span>React</span><span>Node.js</span><span>JWT</span></div><details><summary>Technical details</summary><ul><li>Filtered job search and hiring pipeline management.</li><li>Resume uploads through Cloudinary.</li><li>Screenshot is a concept mockup with sample data, including planned features.</li></ul></details><a class="text-link" href="https://github.com/adarshpj09/hiresync" target="_blank" rel="noopener">Source code ↗</a></div></article>
+<article class="project" data-categories="web">
+  <button class="project-media image-open hiresync"
+    data-image="assets/hiresync.webp"
+    data-caption="HireSync original concept mockup"
+    aria-label="Enlarge HireSync mockup">
+    <img src="assets/hiresync.webp"
+      alt="HireSync original concept mockup"
+      loading="lazy">
+    <span class="media-zoom">⤢</span>
+  </button>
+
+  <div class="project-body">
+    <div class="project-meta">
+      <span>WEB DEVELOPMENT</span>
+      <span>04 / 04</span>
+    </div>
+
+    <h3>HireSync</h3>
+
+    <p>An interactive recruitment platform featuring
+    candidate and recruiter dashboards, job discovery,
+    application tracking and hiring pipeline management.</p>
+
+    <div class="tags">
+      <span>React</span>
+      <span>TypeScript</span>
+      <span>Vite</span>
+      <span>LocalStorage</span>
+      <span>Vercel</span>
+    </div>
+
+    <details>
+      <summary>Technical details</summary>
+      <ul>
+        <li>Search and filter job opportunities.</li>
+        <li>Interactive recruiter hiring pipeline.</li>
+        <li>Persistent demo application tracking.</li>
+        <li>Responsive interface with dark mode.</li>
+      </ul>
+    </details>
+
+    <a class="text-link"
+      href="https://hiresync-two.vercel.app/"
+      target="_blank" rel="noopener">
+      Live Demo ↗
+    </a>
+
+    <a class="text-link"
+      href="https://github.com/adarshpj09/hiresync"
+      target="_blank" rel="noopener">
+      Source Code ↗
+    </a>
+  </div>
+</article>
 </div></section>
 <section class="section paper" id="skills"><div class="wrap"><div class="section-head"><div><p class="eyebrow">TECH STACK</p><h2>My <em>toolkit.</em></h2></div><p class="muted head-note">Tools I've used in projects or learned through coursework and training.</p></div><div class="skill-tabs filters" aria-label="Filter skills"><button class="skill-filter filter active" data-skill="all" aria-pressed="true">All</button><button class="skill-filter filter" data-skill="languages" aria-pressed="false">Languages</button><button class="skill-filter filter" data-skill="web" aria-pressed="false">Web</button><button class="skill-filter filter" data-skill="testing" aria-pressed="false">Testing</button><button class="skill-filter filter" data-skill="data" aria-pressed="false">Data</button><button class="skill-filter filter" data-skill="tools" aria-pressed="false">Tools</button></div>
 <div class="skills-grid"><article class="skill" data-skillgroup="languages"><h3>Languages</h3><div class="skill-list"><span>Python</span><span>JavaScript</span><span>SQL</span><span>Java</span><span>C / C++</span><span>HTML / CSS</span></div></article><article class="skill" data-skillgroup="web"><h3>Web &amp; backend</h3><div class="skill-list"><span>React</span><span>Node.js</span><span>Express</span><span>REST APIs</span><span>Socket.IO</span><span>Spring Boot</span><span>Vite</span></div></article><article class="skill" data-skillgroup="testing"><h3>Testing &amp; QA</h3><div class="skill-list"><span>Pytest</span><span>Selenium</span><span>Postman</span><span>JMeter</span><span>Jenkins</span><span>Playwright</span><span>API testing</span><span>E2E testing</span></div></article><article class="skill" data-skillgroup="data"><h3>Data engineering</h3><div class="skill-list"><span>pandas</span><span>ETL</span><span>matplotlib</span><span>PostgreSQL</span><span>SQLite</span><span>MySQL</span><span>MongoDB</span><span>Supabase</span></div></article><article class="skill" data-skillgroup="tools"><h3>Tools &amp; platforms</h3><div class="skill-list"><span>Git</span><span>GitHub</span><span>Render</span><span>Cloudinary</span><span>Power BI</span><span>Excel</span><span>ESP32</span><span>Arduino IDE</span></div></article></div></div></section>
